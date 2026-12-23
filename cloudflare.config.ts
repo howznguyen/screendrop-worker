@@ -15,6 +15,7 @@ type Deployment = {
   databaseName?: string
   databaseId: string
   bucketName: string
+  customDomain?: string
 }
 
 const deploymentFile = resolve(process.cwd(), "screendrop.deploy.json")
@@ -37,6 +38,9 @@ export default defineConfig({
     compatibilityDate: "2026-07-17",
     compatibilityFlags: ["nodejs_compat"],
     entrypoint: "@tanstack/react-start/server-entry",
+    ...(deployment.customDomain
+      ? { domains: [deployment.customDomain], workersDev: true }
+      : {}),
     observability: {
       enabled: true,
     },

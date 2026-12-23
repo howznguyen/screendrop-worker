@@ -3,5 +3,7 @@
   "workerName": "screendrop",
   "databaseName": "screendrop-db",
   "bucketName": "screendrop-files",
-  "databaseId": "9ffb8dca-7a1c-42ca-a283-3a82946c0626"
+  "databaseId": "9ffb8dca-7a1c-42ca-a283-3a82946c0626",
+  "customDomain": "screendrop.howznguyen.dev",
+  "url": "https://screendrop.howznguyen.dev"
 }
